@@ -61,7 +61,7 @@ async function pegarUmPost(id) {
         fetch(`${url}/${id}/comments`)
     ])
     const dataPost = await conteudoPost.json();
-    console.log(datapost)
+    console.log(dataPost)
 
     //preenchendo o conteúdo do container-post que está lá no post.html
     const título = document.createElement("h1")
@@ -81,7 +81,7 @@ async function pegarUmPost(id) {
     dataComments.map((comment) => {
             //Criando o autor
             const autor = document.createElement("h3")
-            autor.innerText = document.email
+            autor.innerText = comment.email
             //precisamos ir no arquivo post.html, e verificar o id da div
             //  reservada para conter os comentários.
             containerComentarios.appendChild(autor)
